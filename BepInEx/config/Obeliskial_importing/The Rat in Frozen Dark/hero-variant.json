@@ -1,0 +1,11 @@
+{
+  "hero": "warlock",
+  "id": "shazixnar.zek",
+  "label": "霜夜咒鼠",
+  "labels": {
+    "en": "Frosthex"
+  },
+  "companions": [
+    "The Rat in Frozen Dark Cards"
+  ]
+}

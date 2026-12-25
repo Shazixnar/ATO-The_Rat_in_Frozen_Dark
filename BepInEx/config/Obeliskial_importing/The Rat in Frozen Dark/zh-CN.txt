@@ -1,0 +1,14 @@
+zekcursepower=诅咒之力
+zekcursepower_description=治疗自身相当于伤害值的 15%。<br>你身上的黑暗层数会在 44 层爆炸，除非特别指明，否则不会被驱散，不会降低你的暗影抗性，每一层提升你 10% 伤害输出。
+zekdarkestabyss=无尽深渊
+zekdarkestabyss_description=黑暗 +2。<br>敌人身上的每层黑暗增加 5% 爆炸伤害，最终黑暗爆炸伤害提升 30%。
+zekdarkfeast=黑暗盛宴
+zekdarkfeast_description=黑暗 +2。敌人身上的每层黑暗降低 1.5% 暗影抗性。<br>回合开始时，若你拥有 5（20） 黑暗，将你的手牌费用减少 1（2），直到丢弃为止。
+zekfrozendark=霜结黑暗
+zekfrozendark_description=黑暗 +1。你拥有腐化的寒冰法术（在城镇商店找到它们），敌人身上的冰冻最大层数为 100。<br>打出一张“暗影法术”牌时，对所有敌人施加 1 灾祸和 1 冰冻，打出一张“寒冰法术”牌时，获得 1 能量，对所有敌人施加 1 黑暗。（4 次/回合）
+custommainperkdark2c=敌人受到的黑暗爆炸会提高每层 0.7 伤害。
+custommainperkchill2d=敌人身上的每 20 层冰冻会提高 0.1 黑暗爆炸伤害，该英雄回合结束时每 14 层冰冻也会获得 1 加固。
+traits_cursepower=诅咒之力
+traits_darkestabyss=无尽深渊
+traits_darkfeast=黑暗盛宴
+traits_frozendark=霜结黑暗

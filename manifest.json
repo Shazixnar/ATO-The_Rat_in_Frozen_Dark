@@ -1,10 +1,10 @@
 {
     "name": "The_Rat_in_Frozen_Dark",
-    "version_number": "1.1.9",
+    "version_number": "1.1.12",
     "website_url": "https://github.com/Shazixnar/ATO-The_Rat_in_Frozen_Dark",
-    "description": "Zek is better at curse or corrupting Cold cards now",
+    "description": "Zek is better at curse or corrupting Cold cards now (unofficial AtO 1.8 build)",
     "dependencies": [
-        "meds-Obeliskial_Essentials-2.0.3",
-        "meds-Obeliskial_Content-1.7.6"
+        "Shazixnar-Obeliskial_Essentials-2.0.5",
+        "Shazixnar-Obeliskial_Content-1.7.12"
     ]
 }

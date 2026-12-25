@@ -1,3 +1,18 @@
+# 1.1.12
+
+Ported to Across the Obelisk 1.8: rebuilt against the 1.8 assembly. `Character.IndirectDamage` gained a
+`bool ignoreBlock` parameter, so binaries built for 1.7.x fail to resolve the method at runtime
+(`MissingMethodException`, the battle then stalls on turn 1 with no cards drawn). No behaviour changes.
+Updated dependencies to Obeliskial Essentials 2.0.5 and Obeliskial Content 1.7.11.
+
+# 1.1.11
+
+Updated dependencies to Obeliskial Essentials 2.0.5 and Obeliskial Content 1.7.9.
+
+# 1.1.10
+
+Repackaged with the latest build of the DLL. The archive uploaded previously still contained an outdated DLL, so this release simply ships the correct one. Mod content is unchanged.
+
 # 1.1.9
 
 Update for the current game version (2026.11.26).
